@@ -1,7 +1,7 @@
 
-# ¡Bienvenida!
+# ¡Bienvenido!
 
-# Bienvenido al repositorio de Ingenieria de Software.
+# Repositorio de Ingeniería de Software.
 
 ## Integrantes
 
