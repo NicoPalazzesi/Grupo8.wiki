@@ -7,7 +7,7 @@
 * Lanciotti, Julieta
 * Palazzesi, Nicolás
 
-Somos estudiantes de la Facultad de Informática UNLP.
+Somos estudiantes de Ingeniería en Computación de la Facultad de Informática UNLP.
 
 ***
 
