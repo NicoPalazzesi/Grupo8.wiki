@@ -1,5 +1,5 @@
 
-# ¡Bienvenido al repositorio de Ingeniería de Software!.
+# ¡Bienvenido al repositorio de Ingeniería de Software!
 
 ## Integrantes
 
