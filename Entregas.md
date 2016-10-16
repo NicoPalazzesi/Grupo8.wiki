@@ -1,6 +1,3 @@
-![](https://kn3.net/60B327D76FBPNG.html)
-
-
 # Obtención de Requerimientos de Software. 
 
 La primera entrega del proyecto consta de la Especificación de Requisitos de Software. Para la realización de la misma se llevaron a cabo las correspondientes entrevistas a los propietarios del blog **"Una Gauchada"**. Además, se realizó un cuestionario para la evaluación del funcionamiento del mismo a aquellos usuarios que frecuentaban dicho blog.
