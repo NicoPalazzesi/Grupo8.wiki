@@ -1,3 +1,5 @@
+![](https://kn3.net/60B327D76FBPNG.html)
+
 
 # Obtención de Requerimientos de Software. 
 
