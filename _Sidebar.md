@@ -1,1 +1,1 @@
-[Obtencion de requerimientos de software](/Entregas#obtención-de-requerimientos-de-software)
+[Obtencion de requerimientos de software](Entregas#obtención-de-requerimientos-de-software)
