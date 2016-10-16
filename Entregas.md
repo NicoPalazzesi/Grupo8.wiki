@@ -7,5 +7,10 @@ A continuación se detallarán con detenimiento el contenido de las entrevistas 
 
 [Especificación de Requisitos de Software](https://www.dropbox.com/sh/os6khn08938u8k9/AAB8AQMqzFFMPdK6eetbTlJCa?dl=0)
 
+***
+
+# Plan de Gestión de Proyecto.
+
+
 
 
