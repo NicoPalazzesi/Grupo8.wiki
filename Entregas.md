@@ -11,6 +11,6 @@ A continuación se detallarán con detenimiento el contenido de las entrevistas 
 
 # Plan de Gestión de Proyecto.
 
-
+[Plan de Gestión de Proyecto](https://drive.google.com/open?id=0B2QhFrl5bw6ZX092YlNjc3pmeFE)
 
 
