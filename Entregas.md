@@ -1,3 +1,8 @@
+[![los plagios logo.png](https://s22.postimg.org/pkmckob29/los_plagios_logo.png)](https://postimg.org/image/7uknzmxh9/)  **_Los Plagios S.R.L_**
+
+
+
+
 # Obtención de Requerimientos de Software. 
 
 La primera entrega del proyecto consta de la Especificación de Requisitos de Software. Para la realización de la misma se llevaron a cabo las correspondientes entrevistas a los propietarios del blog **"Una Gauchada"**. Además, se realizó un cuestionario para la evaluación del funcionamiento del mismo a aquellos usuarios que frecuentaban dicho blog.
@@ -9,6 +14,8 @@ A continuación se detallarán con detenimiento el contenido de las entrevistas 
 ***
 
 # Plan de Gestión de Proyecto.
+
+En el presente documento se describirá con más detalle todo lo relacionado con el desarrollo del software y lo que implica el mismo; incluyendo presupuesto y tiempos estimados de entrega.
 
 [Plan de Gestión de Proyecto](https://drive.google.com/open?id=0B2QhFrl5bw6ZX092YlNjc3pmeFE)
 
