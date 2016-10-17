@@ -17,6 +17,6 @@ A continuación se detallarán con detenimiento el contenido de las entrevistas 
 
 En el presente documento se describirá con más detalle todo lo relacionado con el desarrollo del software y lo que implica el mismo; incluyendo presupuesto y tiempos estimados de entrega.
 
-[Plan de Gestión de Proyecto](https://drive.google.com/open?id=1IWGty81HXgqqI2TykbVgyfAHGR_9W0Nm-ST5shTYm7A)
+[Plan de Gestión de Proyecto](https://drive.google.com/open?id=0B2QhFrl5bw6ZVWV1UWV3TjRkanc)
 
 
