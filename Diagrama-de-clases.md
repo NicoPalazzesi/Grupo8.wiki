@@ -1,5 +1,4 @@
 # Diagrama de clases Entidad - Relación
 
 
-
-[![base_de_datos.jpg](https://s3.postimg.org/tfcxlq49v/base_de_datos.jpg)](https://postimg.org/image/3wkl8pkpr/)
+[![diagrama_entidad_relacion_ing_sw.jpg](https://s11.postimg.org/uhkav6083/diagrama_entidad_relacion_ing_sw.jpg)](https://postimg.org/image/bch1leljz/)
