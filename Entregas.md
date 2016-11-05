@@ -9,7 +9,7 @@ La primera entrega del proyecto consta de la Especificación de Requisitos de So
 
 A continuación se detallarán con detenimiento el contenido de las entrevistas (realizadas por los miembros de la empresa **"Los Plagios S.R.L"**) como así también el del cuestionario realizado, incluyendo la correspondiente especificación de requisitos de software según el estándar de IEEE 830 (SRS).
 
-[Especificación de Requisitos de Software](https://drive.google.com/drive/folders/0B2QhFrl5bw6ZT0hobWtCU2tJdTg?usp=sharing)
+[Especificación de Requisitos de Software](https://docs.google.com/document/d/1RXfanqBAe1BM1yIfSwIzNsFMRAm3E9Iz4seu8B1HQ9g/edit?usp=sharing)
 
 ***
 
