@@ -10,4 +10,10 @@ Problemas: Falta de conocimiento del lenguaje de programación, fallas al intent
 Se crearon las tablas de Publicaciones y Logros. Se cargaron los logros iniciales indicados en la entrevista y una publicación de prueba. Se avanzó en el aspecto de diseño principal del sitio.
 Problemas:Falta de conocimiento del lenguaje de programación, problemas al mostrar ciertas páginas en el servidor local, problemas con los scopes al intentar ordenar de cierta forma.
 
+5/11/16
+Se terminó la presentación de las publicaciones. Se intentó agregar campos a los usuarios. Se terminó con los módulos de altas, bajas y modificación de logros. 
+Problemas: Al intentar sincronizar el proyecto mediante Github, se produjeron errores. Problemas con los formularios y sus estilos. Problemas al intentar realizar migraciones en rails.
 
+6/11/16
+Se corrigieron errores en la vista de las publicaciones y se agregó la página para mostrar los detalles de una publicación; se agregaron formularios, campos requeridos e inicio y cierre de sesión a los usuarios. Se agregaron notificaciones de errores.
+Problemas: Al intentar sincronizar el proyecto mediante Github, se produjeron errores. Problemas con las rutas. 
