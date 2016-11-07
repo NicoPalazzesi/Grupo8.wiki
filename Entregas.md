@@ -19,3 +19,19 @@ En el presente documento se describirá con más detalle todo lo relacionado con
 
 [Plan de Gestión de Proyecto](https://docs.google.com/document/d/1RXfanqBAe1BM1yIfSwIzNsFMRAm3E9Iz4seu8B1HQ9g/edit?usp=sharing)
 
+***
+
+# Anexo de Administración del Tratamiento de Riesgos
+
+En este documento se detallan los posibles riesgos que podrían ocurrir durante el desarrollo del proyecto y las estrategias para prevenirlos y/o mitigarlos.
+
+[Tratamiento de Riesgos](https://docs.google.com/document/d/1VohTiFlLtDn-QGIItZahEAlzToxJV6EC9eZSGVxU03g/edit?usp=sharing)
+
+***
+
+# Documento de Diseño de Interfaces
+
+En el presente documento se describe la interfaz del sitio, así como las ayudas, atajos y salidas del mismo. Además se indica como se tratarán ciertos errores y como se intentará prevenirlos.
+
+[Interfaz](https://docs.google.com/document/d/1cMQHt64y_LY1a_AUpdgPh1Zj4xyD0-WG5p2Ttuaw5d8/edit?usp=sharing)
+
