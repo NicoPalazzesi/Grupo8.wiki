@@ -17,3 +17,11 @@ Problemas: Al intentar sincronizar el proyecto mediante Github, se produjeron er
 6/11/16
 Se corrigieron errores en la vista de las publicaciones y se agregó la página para mostrar los detalles de una publicación; se agregaron formularios, campos requeridos e inicio y cierre de sesión a los usuarios. Se agregaron notificaciones de errores.
 Problemas: Al intentar sincronizar el proyecto mediante Github, se produjeron errores. Problemas con las rutas. 
+
+7/11/16
+Se terminó de corregir el diseño de la página principal y de las publicaciones, se terminaron los módulos de usuario, se juntaron los módulos de logros, publicaciones y usuarios. 
+Problemas: Fallas al intentar utilizar PostgreSQL y Heroku. Problemas al intentar sincronizar el proyecto mediante GitHub.
+
+8/11/16
+Se solucionaron los problemas con PostgreSQL. Se resolvieron algunos inconvenientes ocasionados al intentar utilizar datos de usuario en publicaciones. 
+Problemas: Inconvenientes al intentar subir la aplicación a Heroku, no fue posible actualizar el sitio a la ultima versión. 
