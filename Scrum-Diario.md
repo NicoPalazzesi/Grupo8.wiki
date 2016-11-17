@@ -43,5 +43,5 @@ Se actualizó el formulario de editar perfil. Problemas: ninguno
 **15/11/16**
 Se comenzó la implementación del modelo para simular la compra de puntos. Problemas: validar los campos y actualizar los puntos del usuario. Problemas del lenguaje
 
-**16/11/2016** 
+**16/11/16** 
 Se actualizó el formulario de registrarse para impedir el ingreso a personas menores de 18 años. Se finalizó la simulación de compra de puntos. Se realizó la barra de busqueda. Se comenzó a implementar el modelo de bajas y altas de publicaciones. Se generó el modelo de comentarios. Por otra parte se agregó la relación entre publicaciones, comentarios y usuarios. Se realizaron cambios en la vista de las publicaciones y por último se visualizó la sección de comentarios en las publicaciones. Problemas: el lenguaje. Errores a la hora de utilizar bootstrap.                        
