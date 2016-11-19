@@ -44,4 +44,11 @@ Se actualizó el formulario de editar perfil. Problemas: ninguno
 Se comenzó la implementación del modelo para simular la compra de puntos. Problemas: validar los campos y actualizar los puntos del usuario. Problemas del lenguaje
 
 **16/11/16** 
-Se actualizó el formulario de registrarse para impedir el ingreso a personas menores de 18 años. Se finalizó la simulación de compra de puntos. Se realizó la barra de busqueda. Se comenzó a implementar el modelo de bajas y altas de publicaciones. Se generó el modelo de comentarios. Por otra parte se agregó la relación entre publicaciones, comentarios y usuarios. Se realizaron cambios en la vista de las publicaciones y por último se visualizó la sección de comentarios en las publicaciones. Problemas: el lenguaje. Errores a la hora de utilizar bootstrap.                        
+Se actualizó el formulario de registrarse para impedir el ingreso a personas menores de 18 años. Se finalizó la simulación de compra de puntos. Se realizó la barra de busqueda. Se comenzó a implementar el modelo de bajas y altas de publicaciones. Se generó el modelo de comentarios. Por otra parte se agregó la relación entre publicaciones, comentarios y usuarios. Se realizaron cambios en la vista de las publicaciones y por último se visualizó la sección de comentarios en las publicaciones. Problemas: el lenguaje. Errores a la hora de utilizar bootstrap.
+
+**18/11/16**
+Se solucionaron algunos problemas con Postgre. Se agregó una migración para eliminar la tabla ofrecimientos existente ya que se había generado un conflicto en la base de datos local. Se realizaron cambios en el seed para agregar un user_id a una publicación y así evitar errores a la hora de subir la aplicación al servidor. Se realizaron cambios en la vista show de las publicaciones para agregar la sección de ofrecimientos (asi como el botón para ofrecerse, un campo para la correspondiente descripción y la fecha de realización). Se realizaron también todas las validaciones correspondientes sobre el tema. Además se realizaron cambios en las vistas de nuevo ofrecimiento.
+Problemas: Falta de conocimiento sobre como realizar la realacion entr los ofrecimientos y los usuarios.
+
+**19/11/16**
+Se finalizó la alta de los ofrecimientos. Se realizaron cambios en las vistas de las publicaciones para que el usuario pueda aceptar a otro. Se tuvieron en cuenta todas las validaciones correspondientes.
