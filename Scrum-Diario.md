@@ -56,3 +56,9 @@ Problemas: Falta de conocimiento sobre como realizar la realacion entr los ofrec
 **19/11/16**
 Se finalizó la alta de los ofrecimientos. Se realizaron cambios en las vistas de las publicaciones para que el usuario pueda aceptar a otro. Se tuvieron en cuenta todas las validaciones correspondientes. Se continuó con el modelo de calificar.
 Problemas: Inconvenientes al realizar relación entre el usuario y los logros. Problemas con el lenguaje.
+
+**21/11/16**
+Se realizaron las modificaciones correspondientes referidas a las validaciones de los formularios. Se implementó el ver perfil de los usuarios. Problemas: inconvenientes con el lenguaje.
+
+**22/11/16**
+Se agregó un acceso para ver el perfil de uno mismo. Se corrigieron validaciones de formularios. Se subió la aplicación a Heroku. Problemas con el lenguaje y Heroku.
