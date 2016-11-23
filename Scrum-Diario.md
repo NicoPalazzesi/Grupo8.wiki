@@ -62,3 +62,6 @@ Se realizaron las modificaciones correspondientes referidas a las validaciones d
 
 **22/11/16**
 Se agregó un acceso para ver el perfil de uno mismo. Se corrigieron validaciones de formularios. Se subió la aplicación a Heroku. Problemas con el lenguaje y Heroku.
+
+
+## Tercer Sprint -- Scrum Master: Palazzesi Nicolás
