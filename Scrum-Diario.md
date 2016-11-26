@@ -65,3 +65,9 @@ Se agregó un acceso para ver el perfil de uno mismo. Se corrigieron validacione
 
 
 ## Tercer Sprint -- Scrum Master: Palazzesi Nicolás
+
+**24/11/16**
+Se soluciono un inconveniente que no restaba un punto al momento de crear una publicación. Se realizo una investigación sobre el comandos del lenguaje.
+Problemas: sintaxis de algunos comandos del lenguaje.
+
+**26/11/16**
