@@ -71,7 +71,7 @@ Se soluciono un inconveniente que no restaba un punto al momento de crear una pu
 Problemas: sintaxis de algunos comandos del lenguaje.
 
 **26/11/16**
-Se agrego las funciones de reportes al sistema quedando pendiente una cuestión de diseño que será tratada junto al cliente. También se agregaron listados en el perfil de los usuarios para que estos puedan ver un listado con las publicaciones que realizaron así como las publicaciones a las que se han ofrecido. Por ultimo se debatieron diferentes posibles soluciones a un problema con los logros. Problemas: El lenguaje de programación.
+Se agrego las funciones de reportes al sistema quedando pendiente una cuestión de diseño que será tratada junto al cliente. También se agregaron listados en el perfil de los usuarios para que estos puedan ver un listado con las publicaciones que realizaron así como las publicaciones a las que se han ofrecido. Se avanzo en la sección de comentarios de las publicaciones. Por ultimo se debatieron diferentes posibles soluciones a un problema con los logros. Problemas: El lenguaje de programación.
 
 **27/11/16**
 Se agregaron carteles de confirmación a la hora de eliminar un logro o una publicación. Se intento avanzar con el problema relacionado a los logros. Problemas: el lenguaje de programación.
