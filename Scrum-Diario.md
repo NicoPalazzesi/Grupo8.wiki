@@ -89,3 +89,6 @@ Se agrego la posibilidad de responder a un comentario.
 **02/12/16**
 Se agrego una funcionalidad que permite a cada usuario visualizar sus gauchadas. Se avanzo en el borrado de los logros.
 Problemas: el lenguaje de programación, postgre y git.
+
+**03/12/16**
+Se agregaron carteles en la sección de logros con el fin de facilitar su uso por parte del cliente y se realizaron algunos cambios visuales en la misma sección.
