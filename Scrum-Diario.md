@@ -78,3 +78,12 @@ Se agregaron carteles de confirmación a la hora de eliminar un logro o una publ
 
 **28/11/16**
 Se intento avanzar con el problema relacionado a los logros. Se corrigió un problema en el perfil de los usuarios. Problemas: el lenguaje de programación.
+
+**30/11/16**
+Se finalizaron los cambios pedidos por el cliente en el segundo sprint para la compra de puntos. Se arreglaron inconvenientes relacionados a dejar un comentario. Se realizaron cambios a los detalles de las publicaciones. Se realizaron algunas relaciones entre modelos. Se avanzo con el borrado de los logros.
+
+**01/12/16**
+Se agrego la posibilidad de responder a un comentario.
+
+**02/12/16**
+Se agrego una funcionalidad que permite a cada usuario visualizar sus gauchadas. Se avanzo en el borrado de los logros.
