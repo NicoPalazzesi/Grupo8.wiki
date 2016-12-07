@@ -92,3 +92,8 @@ Problemas: el lenguaje de programación, postgre y git.
 
 **03/12/16**
 Se agregaron carteles en la sección de logros con el fin de facilitar su uso por parte del cliente y se realizaron algunos cambios visuales en la misma sección.
+
+**04/12/16**
+Se realizaron pruebas a los logros en busqueda de errores. Se analizaron distintos casos y se fueron corrigiendo errores al respecto. Se soluciono un problema relacionados a las compra que impedia que los reportes de las ganancias se realizara correctamente. Se agregaron mensajes informativos y un boton para volver a la pagina principal luego de realizar una busqueda. Se modifico la vista de las publicaciones para que cuando el usuario que realizo la publicacion acepte un ofrecimiento solo se vea el ofrecimiento aceptado. Se soluciono un problema que no dejaba visualizar algunas publicaciones. Se agrego una validación extra al codigo de seguridad en la sección de compras.
+
+**06/12/16**
